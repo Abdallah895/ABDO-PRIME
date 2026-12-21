@@ -1,4 +1,2 @@
-node_modules/
-auth/
-ABDO-PRIME.zip
-*.zip
+node_modules
+session
